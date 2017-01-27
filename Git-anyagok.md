@@ -7,6 +7,7 @@
 
 ## Online anyagok
 
+- [GitHub oktató anyaga](https://guides.github.com/activities/hello-world/)
 - [git - the simple guide](http://rogerdudler.github.io/git-guide/)
 - [Git könyv](https://git-scm.com/book/en/v2/)
     - ["git branching in a nutshell" fejezete](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
