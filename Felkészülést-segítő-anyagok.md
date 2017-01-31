@@ -20,6 +20,7 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
     - http://programmers.stackexchange.com/questions/122014/what-are-the-key-points-of-working-effectively-with-legacy-code
     - http://www.slideshare.net/nashjain/working-effectively-with-legacy-code-presentation
 - Code smells: https://blog.codinghorror.com/code-smells/
+- Refactoring methods: https://refactoring.com/catalog/
 
 ## Ajánlott Olvasmányok 
 
