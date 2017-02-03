@@ -2,4 +2,5 @@
 
 1. [Felkészülést segítő anyagok](wiki/Felk%C3%A9sz%C3%BCl%C3%A9st-seg%C3%ADt%C5%91-anyagok)
 2. [Git-anyagok](wiki/Git-anyagok)
-3. [Referencia architektúra](wiki/System-architecture)
+3. [Fejlesztői eszközök](wiki/Fejleszt%C5%91i-eszk%C3%B6z%C3%B6k)
+4. [Referencia architektúra](wiki/System-architecture)
