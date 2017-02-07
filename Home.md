@@ -4,3 +4,4 @@
 2. [Git-anyagok](wiki/Git-anyagok)
 3. [Fejlesztői eszközök](wiki/Fejleszt%C5%91i-eszk%C3%B6z%C3%B6k)
 4. [Referencia architektúra](wiki/System-architecture)
+5. [Bemutató videók az egyes funkciókról](wiki/YouTube-videos-about-driver-assistant-features)
