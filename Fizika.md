@@ -4,4 +4,8 @@ Ezen jelenségeket (és még sok minden mást) egy autós játék fizikájáról
 
 Szintén hasznos lehet még [ezen írás](http://www.iforce2d.net/b2dtut/top-down-car) is, természetesen továbbra is angol nyelven, vagy tetszőleges egyéb irodalom.
 
+## Kanyarodás
+
+- http://gamedev.stackexchange.com/questions/50022/typical-maximum-steering-angle-of-a-real-car
+
 **Figyelem, ezek lényegesen valósághűbb autó szimulálását tűzték ki célul mint ami itt minimálisan elvárt!**
