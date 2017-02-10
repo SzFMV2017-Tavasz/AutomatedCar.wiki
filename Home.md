@@ -5,4 +5,4 @@
 3. [Fejlesztői eszközök](wiki/Fejleszt%C5%91i-eszk%C3%B6z%C3%B6k)
 4. [Referencia architektúra](wiki/System-architecture)
 5. [Bemutató videók az egyes funkciókról](wiki/YouTube-videos-about-driver-assistant-features)
-6. [Az autó fizikájáról](wiki/fizika)
+6. [Az autó fizikájáról](wiki/Az-aut%C3%B3-fizik%C3%A1j%C3%A1r%C3%B3l)
