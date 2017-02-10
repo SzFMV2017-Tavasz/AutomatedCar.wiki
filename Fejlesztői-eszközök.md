@@ -4,4 +4,5 @@ Az ajánlott és támogatott fejlesztői környezet az [IntelliJ IDEA](https://w
 
 Nincs elvi akadálya a [NetBeans](https://netbeans.org/) vagy az [Eclipse](https://eclipse.org/downloads/) használatának sem.
 NetBeanshez ajánlott plugin(-ek): [Git toolbar](http://plugins.netbeans.org/plugin/51604/git-toolbar)
-    
+
+A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron kívül grafikus kliensek is [léteznek](https://git-scm.com/downloads/guis), többek között a [GitHub saját asztali kliense](https://desktop.github.com/).
