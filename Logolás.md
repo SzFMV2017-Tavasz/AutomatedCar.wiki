@@ -25,7 +25,7 @@ A logolási beállítások egyrészt helyzetfüggőek, másrészt a fejlesztő m
     </Loggers>
 </Configuration>
 ```
-A fenti fájlt a projektmappába pl. a `src/main/resources/`-be kell elhelyezni. Jelenlegi beállításokkal **DEBUG** szintű, fájlba nem ment, csupán a fejlesztői környezet konzoljára ír.
+A fenti fájlt a projektmappába pl. a `src/main/resources/`-be kell elhelyezni. Jelenlegi beállításokkal **DEBUG** szintű, fájlba nem ment, csupán a fejlesztői környezet konzoljára ír. A fenti fájl hiányában **ERROR** beállításokkal fog működni.
 
 ## Szintek
 
@@ -34,6 +34,17 @@ A logolásnak több szintje van attól függően, hogy milyen finomságú részl
 ## Használata
 
 ``` java
-logger.debug("Ez egy debug szintű üzenet");
-logger.error("Ez egy error szintű üzenet");
+package hu.oe.nik.automatedcar.demo;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+public class Demo {
+  private static final Logger logger = LogManager.getLogger();
+
+  public void demo(){
+    logger.debug("Ez egy debug szintű üzenet");
+    logger.error("Ez egy error szintű üzenet");
+  }
+}
 ```
