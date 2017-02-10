@@ -14,5 +14,5 @@
 
 ## puskák PDF formátumban
 
-- https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
+- https://education.github.com/git-cheat-sheet-education.pdf
 - https://www.atlassian.com/dms/wac/images/landing/git/atlassian_git_cheatsheet.pdf
