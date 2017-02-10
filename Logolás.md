@@ -48,3 +48,6 @@ public class Demo {
   }
 }
 ```
+
+## További leírás
+- http://howtodoinjava.com/log4j2/log4j-2-xml-configuration-example/
