@@ -4,7 +4,7 @@ Szerencsére több logger is létezik, amik nem csak a `System.out.println` nem 
 
 ## Konfigurálás
 
-A logolási beállítások egyrészt helyzetfüggőek, másrészt a fejlesztő magánügyét képezik, így nem kényszerítjük rá a másikra a kedvenc beállításainkat, így a `log4j2.xml` konfigurációs állomány nincs a git verziókezelő felügyelete alatt. Példa a tartalmára [[forrás](http://stackoverflow.com/a/21206994/4737417)]:
+A logolási beállítások egyrészt helyzetfüggőek, másrészt a fejlesztő magánügyét képezik, így nem kényszerítjük rá a másikra a kedvenc beállításainkat. Ebből következik, hogy a `log4j2.xml` konfigurációs állomány nincs a *git* verziókezelő felügyelete alatt. Példa a tartalmára [[forrás](http://stackoverflow.com/a/21206994/4737417)]:
 
 ``` xml
 <?xml version="1.0" encoding="UTF-8"?>
