@@ -7,3 +7,4 @@
 5. [Bemutató videók az egyes funkciókról](wiki/YouTube-videos-about-driver-assistant-features)
 6. [Az autó fizikájáról](wiki/Az-aut%C3%B3-fizik%C3%A1j%C3%A1r%C3%B3l)
 7. [Logolás](wiki/Logol%C3%A1s)
+8. [Tippek Trello használatához](wiki/Trello)
