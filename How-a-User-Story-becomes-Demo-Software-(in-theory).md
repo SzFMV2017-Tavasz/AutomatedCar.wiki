@@ -9,6 +9,8 @@
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/proc2.png)
 
+* Dod: Definition of Done
+
 ## Code Review in details
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/proc3.png)
