@@ -7,7 +7,7 @@
 | 5. hét|2017. 03. 15.|Nemzeti ünnep|
 | 6. hét|2017. 03. 22.|**első demo**/retrospektív, második feladat kiadás|
 | 7. hét|2017. 03. 29.|Review|
-| 8. hét|2017. 04. 05.|Legacy Code|
+| 8. hét|2017. 04. 05.|Legacy Code, SOLID|
 | 9. hét|2017. 04. 12.|**második demo**/retrospektív, harmadik feladat kiadás|
 |10. hét|2017. 04. 19.|TDK -- nem lesz előadás|
 |11. hét|2017. 04. 26.|Continous Integration|
