@@ -11,7 +11,7 @@
 | 9. hét|2017. 04. 12.|**második demo**/retrospektív, harmadik feladat kiadás|
 |10. hét|2017. 04. 19.|TDK -- nem lesz előadás|
 |11. hét|2017. 04. 26.|Continous Integration|
-|12. hét|2017. 05. 03.|**második demo**/retrospektív, Coding Dojo|
+|12. hét|2017. 05. 03.|**harmadik demo**/retrospektív, Coding Dojo|
 |13. hét|2017. 05. 10.|Összefoglalás, konzultáció, tárgy feedback|
 |14. hét|2017. 05. 17.|Zárthelyi dolgozat|
 ||2017. 05. ??.|Demo a Boschnál -- egyeztetés alatt|
