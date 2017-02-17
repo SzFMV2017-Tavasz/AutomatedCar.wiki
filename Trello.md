@@ -1,4 +1,6 @@
-A félév során a [Trello](https://trello.com/szfmv2017tavasz)-t használjuk a munkaszervezésére. Összegyűjtöttem néhány tippet a használat hatékonyabbá tételére.
+A félév során a [Trello](https://trello.com/szfmv2017tavasz)-t használjuk a munkaszervezésére. Összegyűjtöttem néhány tippet a használat hatékonyabbá tételére. 
+
+Mindenkinek 5 táblát kell látnia (Everyone, Team1, Team2, Team3 és Team4), ebből értelemszerűen mindenki kettőnek tagja is. Mindenki látja az összes tábla összes kártyáját, kommentelhet is hozzá, de kártyát csak a saját (és az Everyone) táblára tud feltenni.
 
 ## Megszólítások
 
