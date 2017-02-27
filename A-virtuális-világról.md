@@ -12,4 +12,4 @@ A többi elemtől eltérően a kanyar elemek viszonyítási pontja nem a bal fel
 
 A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV2017-Tavasz/documentation/tree/master/resources). Ezeket célszerű a `src/main/resources` mappába elhelyezni, és a kiadott példa szerint hivatkozni. Ugyanakkor *felhívnám a figyelmet*, hogy a kiadott példában található `bosch1.png` nem méretarányos az úthoz képest, így ajánlatos a fent linkelt helyről választani autót, illetve autókat (NPC-k).
 
-Ezen kívül az egyenes útelem pl. 352x352 pixeles, míg az XML-ből 350x350 számítható ki. A ráhagyás a folytonos illesztés végett van (és más elemeknél is előfordul), ezt a megjelenítést végző csapatnak észben tartania.
+Ezen kívül az egyenes útelem pl. 352x352 pixeles, míg az XML-ből 350x350 számítható ki. A ráhagyás a folytonos illesztés végett van (és más elemeknél is előfordul), ezt a megjelenítést végző csapatnak érdemes észben tartania.
