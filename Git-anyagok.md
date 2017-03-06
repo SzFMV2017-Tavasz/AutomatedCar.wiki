@@ -14,6 +14,10 @@
     - ["git branching in a nutshell" fejezete](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 - [Fork szinkronizálása](https://help.github.com/articles/syncing-a-fork/)
 
+## Commit üzenetekről
+
+- [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+
 ## puskák PDF formátumban
 
 - https://education.github.com/git-cheat-sheet-education.pdf
