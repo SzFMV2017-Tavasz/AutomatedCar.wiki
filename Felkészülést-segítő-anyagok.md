@@ -21,6 +21,8 @@ Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legaláb
     - http://www.slideshare.net/nashjain/working-effectively-with-legacy-code-presentation
 - Code smells: https://blog.codinghorror.com/code-smells/
 - Refactoring methods: https://refactoring.com/catalog/
+
+## Egyéb hasznos 
 - [The Transformation Priority Premise](https://8thlight.com/blog/uncle-bob/2013/05/27/TheTransformationPriorityPremise.html)
 
 ## Ajánlott Olvasmányok 
