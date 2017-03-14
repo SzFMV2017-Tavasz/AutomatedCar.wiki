@@ -6,4 +6,4 @@ Például a [Linux kernelkez tartozó előírások](https://01.org/linuxgraphics
 A Java nyelvhez is van(nak) kódformázási előírás(ok), amelyek egy része teljesen általános. Pl. a csomagnevek kisbetűsek, az osztály nevek mindig nagybetűvel kezdődnek (a fejlesztői környezetek ezt például általánosan számon kérik), a metódusnevek pedig kis betűvel kezdődnek továbbá a szóösszetételeknél nagybetűket használunk pl. `metódusNév`.
 
 A tárgy során használjuk a [Google által összeállított kódformázási előírásokat (Google Java Style Guide)](https://google.github.io/styleguide/javaguide.html). 
-Ez persze olyan eseteket is lefed, amelyek a tárgy során nem valószínű, hogy előfordulnak, a behúzás tekintetében pedig inkább a 4 karakter szélességet javaslom.
+Ez persze olyan eseteket is lefed, amelyek a tárgy során nem valószínű, hogy előfordulnak, a behúzás tekintetében pedig személy szerint inkább a 4 karakter szélességet javaslom.
