@@ -7,3 +7,16 @@ A Java nyelvhez is van(nak) kódformázási előírás(ok), amelyek egy része t
 
 A tárgy során használjuk a [Google által összeállított kódformázási előírásokat (Google Java Style Guide)](https://google.github.io/styleguide/javaguide.html). 
 Ez persze olyan eseteket is lefed, amelyek a tárgy során nem valószínű, hogy előfordulnak, a behúzás tekintetében pedig személy szerint inkább a 4 karakter szélességet javaslom.
+
+# Statikus program analízis
+
+A statikus analízis során a programkód végrehajtása nelkül, többnyire a forráskód elemzésével - automatizáltan - történik kód hibáinak feltárása.[Wikipédia](https://en.wikipedia.org/wiki/Static_program_analysis)
+Ilyen eszköz Java nyelvhez például a nyílt forrású [PMD](https://pmd.github.io/), vagy a [Checkstyle](http://checkstyle.sourceforge.net/).
+
+A PMD parancssori eszköz, amely képes reportot generálni, de elérhető plugin az [IntelliJ IDEA](https://plugins.jetbrains.com/plugin/1137-pmdplugin), a [NetBeans](http://plugins.netbeans.org/plugin/57270/easypmd) és az [Eclipse](https://marketplace.eclipse.org/content/eclipse-pmd) környezetekhez is.
+Checkstyle-hoz van [IntelliJ IDEA](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) plugin, a NetBeans és az Eclipse plugin-ek kissé elavultak.
+
+A fejlesztőeszközök már *külső plugin-ek nélkül is* egyre fejlettebb kódelemző képességeket kapnak, rendelkezik ilyennel az [IntelliJ IDEA](https://www.jetbrains.com/help/idea/2016.3/code-analysis.html), és
+a [NetBeans](https://netbeans.org/kb/docs/java/code-inspect.html) is.
+
+A [master repó](https://github.com/SzFMV2017-Tavasz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán osztályozza is.
