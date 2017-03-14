@@ -19,4 +19,4 @@ Checkstyle-hoz van [IntelliJ IDEA](https://plugins.jetbrains.com/plugin/1065-che
 A fejlesztőeszközök már *külső plugin-ek nélkül is* egyre fejlettebb kódelemző képességeket kapnak, rendelkezik ilyennel az [IntelliJ IDEA](https://www.jetbrains.com/help/idea/2016.3/code-analysis.html), és
 a [NetBeans](https://netbeans.org/kb/docs/java/code-inspect.html) is.
 
-A [master repó](https://github.com/SzFMV2017-Tavasz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán osztályozza is.
+A [master repó](https://github.com/SzFMV2017-Tavasz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codacy.com/hc/en-us/articles/207994765-What-are-the-different-Grades-and-how-are-they-calculated-) is (ahol az A a legjobb).
