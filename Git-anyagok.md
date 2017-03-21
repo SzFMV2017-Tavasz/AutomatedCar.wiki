@@ -19,6 +19,7 @@
 - [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
     - ez egy hosszabb, példákkal illusztrált írás (angol  nyelven) a jó commit üzenetekről, 
     - amely [hét szabályban](https://chris.beams.io/posts/git-commit/#seven-rules) foglalja össze, hogy mire kell figyelni
+    - ugyanez érvényes a Pull Requestek üzenetére is, sőt még akkor sem tilos összefoglalni tömören a PR-ben összegzett funkciók lényegét, ha a commit-ok egyébként teljes mértékben betartják a fenti szabályokat!
 
 ## puskák PDF formátumban
 
