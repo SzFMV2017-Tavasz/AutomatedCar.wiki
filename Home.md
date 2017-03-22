@@ -12,3 +12,4 @@
 9. [Az autó fizikájáról](wiki/Az-aut%C3%B3-fizik%C3%A1j%C3%A1r%C3%B3l)
 10. [A virtuális világról](wiki/A-virtu%C3%A1lis-vil%C3%A1gr%C3%B3l)
 12. [Kód stílus és analízis](wiki/Code-Style)
+13. [Tesztlefedettség IDE-n belül](wiki/Code-Coverage)
