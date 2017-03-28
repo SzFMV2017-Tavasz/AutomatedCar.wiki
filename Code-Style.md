@@ -20,3 +20,32 @@ A fejlesztőeszközök már *külső plugin-ek nélkül is* egyre fejlettebb kó
 a [NetBeans](https://netbeans.org/kb/docs/java/code-inspect.html) is.
 
 A [master repó](https://github.com/SzFMV2017-Tavasz/AutomatedCar) össze lett drótozva a [Codacy-val](https://www.codacy.com/app/pintergreg/AutomatedCar/dashboard) és folyamatosan méri a kód minőségét, valamint egy A-tól F-ig tartó skálán [osztályozza](https://support.codacy.com/hc/en-us/articles/207994765-What-are-the-different-Grades-and-how-are-they-calculated-) is (ahol az A a legjobb).
+
+## Javasolt PMD szabálygyűjtemények
+
+- [Basic](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Basic_Rules)
+    - általános előírások változók, vezérlési szerkezetek és osztályok, objektumok használatához
+- [Braces](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Braces_Rules)
+    - Nyitó és záró kapcsos zárójelek nélküli blokkok szűrése, összhangban a [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) ajánlásaival
+    - Némiképp szemben a Clean Code ajánlásával
+- [Code Size](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Code_Size_Rules)
+    - Kód hosszal kapcsolatos figyelmeztetések: túl hosszú metódus, osztály, stb., a refaktorálás szükségességének tipikus jelei 
+- [Design](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Design_Rules)
+- [Import Statements](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Import_Statement_Rules)
+    - importokra vonatkozó ajánlások, pl. redundáns és nem használt importok megszüntetése
+- [Java Logging](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Java_Logging_Rules)
+    - logolással kapcsolatos ajánlások, pl. igyeikszik kiszűrni a `System.out.print|println()` logolási célú használatát
+- [JUnit](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#JUnit_Rules)
+    - Szabályok a JUnit tesztkörnyezethez kapcsolódóan
+- [Naming](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Naming_Rules)
+    - Nevezéktan betartatása összhangban a [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) és a Clean Code ajánlásaival
+- [Optimization](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Optimization_Rules)
+    - Optimalizálás is javaslatok, pl. ciklusban String konkatenálás helyett StringBuilder alkalmazása...
+- [Strict Exceptions](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Strict_Exception_Rules)
+- String and StringBuffer
+    - String-kezelési ajánlások
+- [Type Resolution](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Type_Resolution_Rules)
+    - LooseCoupling: Implementációs részletek kerülése interféseknél, pl. `Set` használata `HashSet` helyett
+    - `import com.foo.*` importok szűrése
+- [Unused Code](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Unused_Code_Rules)
+    - fel nem használt kódrészek szűrése
