@@ -27,7 +27,7 @@ A [master repó](https://github.com/SzFMV2017-Tavasz/AutomatedCar) össze lett d
     - általános előírások változók, vezérlési szerkezetek és osztályok, objektumok használatához
 - [Braces](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Braces_Rules)
     - Nyitó és záró kapcsos zárójelek nélküli blokkok szűrése, összhangban a [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) ajánlásaival
-    - Némiképp szemben a Clean Code ajánlásával
+    - Némiképp szemben a Clean Code ajánlásával, döntés kérdése, hogy melyiket alkalmazzák
     - Magyarázat a (részben) idevágó, elhíresült [Apple goto fail sebezhetőségéről](https://www.dwheeler.com/essays/apple-goto-fail.html)
 - [Code Size](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html#Code_Size_Rules)
     - Kód hosszal kapcsolatos figyelmeztetések: túl hosszú metódus, osztály, stb., a refaktorálás szükségességének tipikus jelei 
