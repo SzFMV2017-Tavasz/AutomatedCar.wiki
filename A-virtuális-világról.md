@@ -10,6 +10,8 @@ Az út elemek viszonyítási pontjait a következők:
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/45right.png) ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/45left.png)
 
+![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/6right.png) ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/6left.png)
+
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/tjunctionright.png)
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/tjunctionleft.png)
 
