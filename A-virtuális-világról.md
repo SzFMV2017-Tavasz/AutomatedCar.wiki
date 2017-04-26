@@ -16,6 +16,7 @@ Az út elemek viszonyítási pontjait a következők:
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/tjunctionleft.png)
 
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/straight.png)
+![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/rotary.png)
 
 A többi elemtőlesetében a nem a bal felső sarok.
 
