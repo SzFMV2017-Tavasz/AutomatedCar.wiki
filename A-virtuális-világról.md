@@ -18,6 +18,9 @@ Az út elemek viszonyítási pontjait a következők:
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/straight.png)
 ![](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/rotary.png)
 
+![2_crossroad_1](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/2_crossroad_1.png)
+![2_crossroad_2](https://raw.githubusercontent.com/SzFMV2017-Tavasz/documentation/master/2_crossroad_2.png)
+
 A többi elemtőlesetében a nem a bal felső sarok.
 
 A világhoz szükséges elemek [megtalálhatóak itt](https://github.com/SzFMV2017-Tavasz/documentation/tree/master/resources). Ezeket célszerű a `src/main/resources` mappába elhelyezni, és a kiadott példa szerint hivatkozni. Ugyanakkor *felhívnám a figyelmet*, hogy a kiadott példában található `bosch1.png` nem méretarányos az úthoz képest, így ajánlatos a fent linkelt helyről választani autót, illetve autókat (NPC-k).
