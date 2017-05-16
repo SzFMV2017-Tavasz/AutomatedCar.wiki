@@ -14,4 +14,4 @@
 |12. hét|2017. 05. 03.|Összefoglalás, konzultáció, tárgy feedback
 |13. hét|2017. 05. 10.|**harmadik demo**/retrospektív, Coding Dojo
 |14. hét|2017. 05. 17.|Zárthelyi dolgozat; **08:00, 1.15 terem**
-|       |2017. 05. ??.|Demo a Boschnál -- egyeztetés alatt
+|       |2017. 06. 15.|Demo a Boschnál -- egyeztetés alatt
